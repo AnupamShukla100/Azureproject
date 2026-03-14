@@ -1,0 +1,9 @@
+{
+	"name": "factoryazureeprojecttt",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "37cce818-2025-4810-9c2c-0d817a7ec85b",
+		"tenantId": "e91c72fc-ffae-4a9f-be5c-e70e2ae7c55f"
+	}
+}
